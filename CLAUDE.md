@@ -127,7 +127,7 @@ non-negotiable.
 - **Wire names are `snake_case`.** This mirrors the gem — even when
   LUTAML notation uses camelCase, the YAML wire form is `snake_case`.
 - **No hand-rolled serialization.** All model (de)serialization goes
-  through the framework — `lutaml-model` in Ruby, `json-schema-to-typescript`
+  through the framework — `lutaml` in Ruby, `json-schema-to-typescript`
   in TS. Never write `to_h` / `from_h` / `to_json` / `from_json` on a
   model class.
 - **Schemas are byte-equal to the gem.** `packages/browser/data/schemas/*.yaml`
